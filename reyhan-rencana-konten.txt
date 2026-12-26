@@ -1,5 +1,8 @@
 ** Rencana Konten Reyhan **
 1. Bikin slideshow Fotografi sederhana untuk Instagram
+a. Fotografi nya random yang penting fotonya terlihat proper dan cukup estetik
+b. Boleh berikan editing ringan
+
 2. Nyicil cover lagu / instrumen pakai gitar
 3. Editing konten cover lagu / instrumen
 4. Reels daily life of UI/UX Designer (bisa 2-3 kali seminggu)
